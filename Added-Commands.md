@@ -65,3 +65,12 @@ Usage:
 Moves a song request at the provided `index` to the top of the queue.
 
 See: [!ytp indexingmode](#223-ytp-indexingmode)
+
+### 2.2.6. !ytp setrequestmax (!ytp limit)
+Extends the native `!ytp setrequestmax` command.
+
+Usage:
+ - `!ytp setrequestmax [limit]`
+ - `!ytp setrequestmax ['mod' or 'vip' or 'sub'] [limit]`
+
+Sets the concurrent song requests limit for users without a role, with the Moderator role ('mod'), with the VIP role ('vip'), or with the Subscriber role ('sub'). Users can request a number of songs equal to the maximum among all roles they belong to, including no role.
