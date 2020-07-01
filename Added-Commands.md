@@ -7,6 +7,7 @@ Some commands rely on third party services to operate. These are provided on an 
 ## 2.1. custom/customCommands.js
 Replaces the native module `commands/customCommands.js`.  
 Enables a websocket connection to the existing `NewPanelSocketServer` to update the alias list.
+Adds additional custom command tags.
 
 ### 2.1.1. !aliaslist
 Requires:
@@ -18,6 +19,12 @@ Usage:
  - `!aliaslist`
 
 Returns a Google Spreadsheets link to a publicly readable list of aliases PhantomBot has registered.
+
+### 2.2.2 (readfileline) custom command tag
+Usage:
+ - `(readfileline <filename>)`
+
+Prints the nth line of the specified file, when invoked with an argument. E.g: `!sample 2` would print the 2nd line of the file registered to the `!sample` custom command.
 
 ## 2.2. custom/youtubePlayer.js
 Replaces the native module `systems/youtubePlayer.js`.  
